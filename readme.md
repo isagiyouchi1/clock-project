@@ -1,1 +1,1 @@
-just clock
+just clock project
